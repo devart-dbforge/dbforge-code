@@ -24,10 +24,38 @@ dbForge Code is designed for SQL and backend developers, database administrators
 
 dbForge Code is available under the same ID `DevartSoftware.dbforge-code` across all supported VS Code-based environments.
 
-| Editor | Registry | Quick Install |
-| --- | --- | --- |
-| VS Code (desktop) | Visual Studio Marketplace | `code --install-extension DevartSoftware.dbforge-code` |
-| Cursor, Windsurf / Devin Desktop, Kiro, Antigravity, VSCodium, Positron | Open VSX Registry | Open Extensions (`Ctrl+Shift+X` / `Cmd+Shift+X`) and search `DevartSoftware.dbforge-code` |
+<table>
+  <thead>
+    <tr><th>Editor</th><th>Registry</th><th>Quick Install</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>VS Code (desktop)</td>
+      <td>Visual Studio Marketplace</td>
+      <td><code>code --install-extension DevartSoftware.dbforge-code</code></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td>Cursor, Windsurf / Devin Desktop, Kiro, Antigravity, VSCodium, Positron</td>
+      <td>Open VSX Registry</td>
+      <td>Open Extensions (<code>Ctrl+Shift+X</code> / <code>Cmd+Shift+X</code>) and search <code>DevartSoftware.dbforge-code</code></td>
+    </tr>
+  </tbody>
+</table>
+
+## Database Connections & Schema Browsing
+
+Manage your database connections and browse its contents right next to your application code.
+
+- Keep SQL Server, PostgreSQL, MySQL, MariaDB, Oracle, and Amazon Redshift connections together in one **Connections** view.
+- Enter the connection details in a form or paste a connection string to fill in the form.
+- Test a connection before you save it.
+- Connect to PostgreSQL, MySQL, MariaDB, Oracle, and Amazon Redshift over SSL/TLS or through an SSH tunnel.
+- Sign in to SQL Server with SQL Server Authentication, Windows Authentication, or Microsoft Entra MFA.
+- Keep passwords in your editor's secure storage, separate from the saved connections.
+- Browse databases, schemas, tables, views, columns, indexes, keys, and foreign keys, along with materialized views in PostgreSQL and Oracle and stored procedures in SQL Server.
+- See column data types, index and key columns, and the tables that foreign keys refer to directly in the tree.
 
 ## Supported On-Premises & Cloud Databases
 
@@ -60,30 +88,15 @@ The dbForge ecosystem offers other database solutions to match your workflow.
 - For AI-enhanced SQL development in SSMS or Visual Studio, use [dbForge SQL Complete](https://www.devart.com/dbforge/sql/sqlcomplete/?utm_source=github.com&utm_medium=referral&utm_campaign=cc_dbforge_code_github.com_readme).
 - For full database lifecycle management in an AI-powered IDE, explore individual [dbForge Studios](https://www.devart.com/dbforge/?utm_source=github.com&utm_medium=referral&utm_campaign=cc_dbforge_code_github.com_readme) or the multi-database [dbForge Edge](https://www.devart.com/dbforge/edge/?utm_source=github.com&utm_medium=referral&utm_campaign=cc_dbforge_code_github.com_readme). They cover visual database design, SQL development, data management and analysis, database migration and administration, and much more.
 
-## Share With Your Team (.vscode/extensions.json)
-
-Recommend dbForge Code to your teammates. Add the following configuration to `.vscode/extensions.json`:
-
-```json
-{
-  "recommendations": [
-    "DevartSoftware.dbforge-code"
-  ]
-}
-```
-
-If recommendations in Visual Studio Code are enabled, your teammates will see this recommendation when they open the repository in a compatible editor.
-
 ## Pricing & Licensing
 
 The dbForge Code v0.x release is completely free, including for commercial use, with no ad pop-ups. 
-For details about licensing, see the [License](https://marketplace.visualstudio.com/items/DevartSoftware.dbforge-code/license).
+For details about licensing, see the [License](https://github.com/devart-dbforge/dbforge-code/blob/main/LICENSE.txt).
 
 ## Support & Feedback
 
 If you have questions, found an issue, or would like to suggest an improvement, feel free to contact us.
 
-- [dbForge on GitHub](https://github.com/devart-dbforge)
 - [Contact support](mailto:support@devart.com)
 - [Send feedback](https://www.devart.com/company/contactform.html?utm_source=github.com&utm_medium=referral&utm_campaign=cc_dbforge_code_github.com_readme)
 
