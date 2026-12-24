@@ -44,18 +44,17 @@ dbForge Code is available under the same ID `DevartSoftware.dbforge-code` across
   </tbody>
 </table>
 
-## Database Connections & Schema Browsing
+## Database Connections & Schema Explorer
 
-Manage your database connections and browse its contents right next to your application code.
+Connect to databases and browse database schemas and objects right next to your application code.
 
 - Keep SQL Server, PostgreSQL, MySQL, MariaDB, Oracle, and Amazon Redshift connections together in one **Connections** view.
-- Enter the connection details in a form or paste a connection string to fill in the form.
-- Test a connection before you save it.
+- Enter your connection details or paste a connection string in a form, then test the connection to make sure everything is ready before saving.
 - Connect to PostgreSQL, MySQL, MariaDB, Oracle, and Amazon Redshift over SSL/TLS or through an SSH tunnel.
 - Sign in to SQL Server with SQL Server Authentication, Windows Authentication, or Microsoft Entra MFA.
 - Keep passwords in your editor's secure storage, separate from the saved connections.
 - Browse databases, schemas, tables, views, columns, indexes, keys, and foreign keys, along with materialized views in PostgreSQL and Oracle and stored procedures in SQL Server.
-- See column data types, index and key columns, and the tables that foreign keys refer to directly in the tree.
+- See column data types, index and key columns, and the tables that foreign keys refer to directly in the schema tree.
 
 ## Supported On-Premises & Cloud Databases
 
