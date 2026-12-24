@@ -1,0 +1,139 @@
+dbForge Code for Visual Studio Code
+
+PRODUCT-SPECIFIC TERMS
+
+Last updated: December 24, 2026
+
+These Product-Specific Terms (the “Product Terms”) supplement the Devart End-User License Agreement published at https://www.devart.com/using-website/eula.html, as it may be updated from time to time (the “EULA”), and form part of it. The EULA and these Product Terms constitute a single agreement between you and DEVART, the licensor identified in the EULA, governing dbForge Code for Visual Studio Code. Capitalized terms not defined in these Product Terms have the meanings given to them in the EULA.
+
+BY CLICKING "I AGREE" OR A SIMILAR BUTTON IN THE SOFTWARE PRODUCT, AS WELL AS BY INSTALLING, ENABLING, UPDATING, OR OTHERWISE USING THE SOFTWARE PRODUCT, YOU AGREE TO THE EULA AND THESE PRODUCT TERMS. EACH OF THESE ACTIONS ON ITS OWN CONSTITUTES YOUR ACCEPTANCE, REGARDLESS OF WHETHER YOU HAVE TAKEN ANY OF THE OTHERS, AND YOUR ACCEPTANCE TAKES EFFECT WHEN YOU FIRST TAKE ANY OF THESE ACTIONS. IF YOU DO NOT AGREE, DO NOT CLICK "I AGREE", DO NOT INSTALL, ENABLE, UPDATE, OR USE THE SOFTWARE PRODUCT, AND UNINSTALL IT IF IT IS ALREADY INSTALLED.
+
+If you accept these Product Terms on behalf of a company or other legal entity, you represent that you are authorized to bind that entity, and “you” refers to that entity.
+
+# 1.	DEFINITIONS
+
+“Account” means any user account that you use to sign in to a Host Application, including an account with the provider of the Host Application, and any customer account that you hold with DEVART.
+
+“Account Information” means information associated with an Account that you make available to DEVART or to the SOFTWARE PRODUCT, such as your email address, name, or account identifier.
+
+“Free Edition” means any version, edition, feature, or functionality of the SOFTWARE PRODUCT that DEVART makes available free of charge, for as long as DEVART does so.
+
+“Host Application” means Visual Studio Code and any other application in which you install or run the SOFTWARE PRODUCT.
+
+“Official Channels” means the Visual Studio Marketplace, the DEVART website, and any other distribution channel that DEVART designates.
+
+“Paid Edition” means any version, edition, feature, or functionality of the SOFTWARE PRODUCT that DEVART makes available only under a paid, subscription, or evaluation license.
+
+“SOFTWARE PRODUCT” means dbForge Code for Visual Studio Code, including all of its versions, editions, updates, and upgrades, any components that it downloads or installs in the course of its operation, and its documentation.
+
+# 2.	RELATIONSHIP WITH THE EULA
+
+2.1	Incorporation. With respect to dbForge Code for Visual Studio Code, references in the EULA to “this EULA” include these Product Terms, and references in the EULA to the SOFTWARE PRODUCT refer to the SOFTWARE PRODUCT as defined in Section 1.
+
+2.2	Precedence. In the event of a conflict between these Product Terms and the EULA, these Product Terms prevail with respect to the SOFTWARE PRODUCT, but only as to the matters that they expressly address and only to the extent of the conflict. The provisions of the EULA concerning intellectual property, restrictions on use, disclaimer of warranty, limitation of liability, and remedies for breach remain unaffected, except where these Product Terms expressly modify them.
+
+2.3	References to the EULA. These Product Terms refer to provisions of the EULA by their subject matter, and each such reference applies to the corresponding provisions of the EULA as they may be amended or renumbered from time to time.
+
+# 3.	FREE EDITION
+
+3.1	License. Subject to your continuous compliance with the EULA and these Product Terms, DEVART grants you a non-exclusive, non-transferable, non-sublicensable, revocable, and limited free license to install and use the Free Edition on an unlimited number of computers and development environments, including for purposes related to your commercial activities. Any provision of the EULA that limits a free license to express versions or editions does not apply to the Free Edition.
+
+3.2	No Redistribution. Notwithstanding any provision of the EULA that permits the redistribution of an original distribution package, you may not distribute, publish, upload, mirror, or otherwise make the SOFTWARE PRODUCT available to any third party or through any marketplace, registry, or repository. The SOFTWARE PRODUCT may be obtained only from the Official Channels.
+
+3.3	Term and Termination. The license granted under Section 3.1 remains in effect until terminated. DEVART may terminate, suspend, or limit that license at any time and for any reason, in whole or with respect to any version, edition, feature, or functionality, by notice given under Section 11. Upon termination, you shall cease all use of the Free Edition and delete all copies of it as provided in the EULA.
+
+3.4	Support. DEVART has no obligation to provide support, maintenance, or updates for the Free Edition, and any support it provides may be discontinued at any time. The undertaking in the EULA to provide support after the discontinuance of a product does not apply to the Free Edition.
+
+# 4.	PAID EDITIONS AND CHANGES TO THE FREE EDITION
+
+4.1	Rights of DEVART. DEVART may at any time, at its sole discretion:
+
+(a)	introduce Paid Editions, including subscription and evaluation offerings,
+
+(b)	make any feature or functionality, including one previously available in the Free Edition, available only in a Paid Edition, whether in the current version or in any future version,
+
+(c)	modify, limit, suspend, or discontinue the Free Edition or any part of it, and
+
+(d)	require registration, signing in to an Account, activation, or online license validation as a condition of using any part of the SOFTWARE PRODUCT.
+
+4.2	No Entitlement. DEVART makes no commitment that any feature or functionality of the SOFTWARE PRODUCT will remain available free of charge or at all. You are not entitled to any refund, credit, compensation, or other remedy as a result of any action taken by DEVART under Section 4.1.
+
+4.3	Paid Editions. Each Paid Edition is licensed to you under the provisions of the EULA applicable to the License Type that you obtain and under any additional terms presented to you at purchase, at activation, or at the start of an evaluation, which form part of these Product Terms. The license granted under Section 3.1 does not extend to any Paid Edition.
+
+# 5.	UPDATES AND COMPATIBILITY
+
+5.1	Automatic Updates. The SOFTWARE PRODUCT may be updated automatically by the Host Application, depending on its settings, or by DEVART, and you consent to such updates. Updates may add, modify, or remove features or functionality, including by making them available only in a Paid Edition.
+
+5.2	No Obligation. DEVART has no obligation to release updates, to keep any version of the SOFTWARE PRODUCT available, or to maintain its compatibility with any Host Application, operating system, database, or other software or hardware, or with any version of them.
+
+5.3	Updated Terms. DEVART may update these Product Terms in accordance with the provisions of the EULA concerning changes, and an update of the SOFTWARE PRODUCT may include an updated version of these Product Terms. Your installation or continued use of the SOFTWARE PRODUCT after an updated version has been published or made available to you constitutes your acceptance of that version.
+
+# 6.	THIRD-PARTY PLATFORMS AND PROGRAMS
+
+6.1	Host Applications and Platforms. Host Applications and distribution platforms, including the Visual Studio Marketplace, are operated by third parties under their own terms, which alone govern your use of them, and their providers are not parties to the EULA or these Product Terms. DEVART makes no representation or warranty and has no liability with respect to any Host Application or distribution platform, including its availability, functionality, security, or data practices, or any change to it.
+
+6.2	Third Party Programs. Third Party Programs included in the SOFTWARE PRODUCT are subject to their own license terms and to the provisions of the EULA concerning Third Party Programs.
+
+# 7.	PROTECTION OF THE SOFTWARE PRODUCT
+
+7.1	Code Form. The delivery of any part of the SOFTWARE PRODUCT in a human-readable or otherwise accessible form, including as JavaScript or other script code, does not grant you any right or license in it. Such code is protected by the provisions of the EULA concerning intellectual property.
+
+7.2	Restrictions. Without limiting the EULA, you may not, and may not permit or assist any third party to:
+
+(a)	copy, modify, translate, or create derivative works of the SOFTWARE PRODUCT, except for copies made by the Host Application in the ordinary course of installing and running it,
+
+(b)	decompile, disassemble, deobfuscate, or reverse engineer the SOFTWARE PRODUCT, except to the extent that applicable law expressly permits such activity notwithstanding this restriction,
+
+(c)	extract or reuse any code, component, or other element of the SOFTWARE PRODUCT in any other software or service,
+
+(d)	circumvent, disable, or interfere with any activation, license validation, feature restriction, or usage limitation, or use any part of a Paid Edition without a valid license for it, or
+
+(e)	use the SOFTWARE PRODUCT to develop a competing product or service.
+
+7.3	Manner of Acquisition. The restrictions in this Section 7 and in the EULA apply however you obtained the SOFTWARE PRODUCT, including if you obtained it free of charge. Each provision of the EULA that applies to a person who purchases the SOFTWARE PRODUCT with the intent described in it applies equally to any person who obtains the SOFTWARE PRODUCT by any means with such intent.
+
+# 8.	DATA
+
+8.1	Usage Data. The SOFTWARE PRODUCT may collect information about its installation, configuration, and use, including features used, the time and frequency of use, performance, and errors (“Usage Data”), and transmit it to DEVART for the purposes described in the privacy provisions of the EULA. If you have made Account Information available, DEVART may associate Usage Data with it, in which case that Usage Data is not treated as non-personalized data and is processed as described in the privacy policy of DEVART at https://www.devart.com/using-website/privacy-policy.html, as updated from time to time (the “Privacy Policy”). The undertaking in the EULA not to block the transmission of data does not prevent you from disabling the collection of Usage Data through any setting that the SOFTWARE PRODUCT or the Host Application provides for that purpose, and doing so is not a breach of the EULA or these Product Terms.
+
+8.2	Account Information. If you sign in to an Account in the Host Application and permit the SOFTWARE PRODUCT to access that Account, or sign in to an Account with DEVART in connection with the SOFTWARE PRODUCT, DEVART may receive Account Information, including your email address, and you consent to its collection and use as described in this Section 8.2. Notwithstanding any statement in the EULA that DEVART does not obtain personal data, DEVART collects and uses Account Information and other personal information received in connection with the SOFTWARE PRODUCT as described in the Privacy Policy, including to provide, activate, license, and support the SOFTWARE PRODUCT, to communicate with you about the SOFTWARE PRODUCT and your Account, and for marketing purposes, including to send you information about DEVART products, services, and offers. Your choices regarding marketing communications are governed by the Privacy Policy.
+
+8.3	License Activation and Validation. Activation and use of a Paid Edition may require an internet connection and signing in to an Account with DEVART. To activate and validate your license, the SOFTWARE PRODUCT may connect to the online licensing services of DEVART at activation and periodically thereafter and transmit your license identifier, Account Information, and technical information about your installation and environment. If activation or validation cannot be completed for any reason, including the unavailability of such services, the Paid Edition may be disabled or limited until it is completed. To the maximum extent permitted by applicable law, DEVART has no liability, and you are not entitled to any refund, credit, or other remedy, in connection with any such unavailability, disablement, or limitation.
+
+# 9.	AFFILIATES
+
+9.1	Affiliates. Each entity that directly or indirectly controls, is controlled by, or is under common control with DEVART (an “Affiliate”) may rely on and enforce the provisions of the EULA and these Product Terms concerning disclaimer of warranty and limitation of liability, and Section 10, as if it were named in them in addition to DEVART, and those provisions of the EULA are expressly modified accordingly. The aggregate liability of DEVART and all Affiliates, taken together, shall not exceed the maximum aggregate liability of DEVART under the EULA.
+
+9.2	No Other Third-Party Rights. Except as provided in Section 9.1, no person other than you and DEVART may enforce any provision of the EULA or these Product Terms.
+
+# 10.	GOVERNING LAW AND JURISDICTION
+
+10.1	Application. With respect to the SOFTWARE PRODUCT, this Section 10 replaces the provisions of the EULA concerning governing law and dispute resolution.
+
+10.2	Governing Law. The EULA and these Product Terms, and any dispute or claim arising out of or relating to them or to the SOFTWARE PRODUCT, including any non-contractual dispute or claim (a “Dispute”), are governed by the laws of the Hong Kong Special Administrative Region (“Hong Kong”), without regard to its conflict-of-laws rules. The United Nations Convention on Contracts for the International Sale of Goods does not apply.
+
+10.3	Jurisdiction. The courts of Hong Kong have exclusive jurisdiction over any Dispute brought against DEVART or any Affiliate. You irrevocably submit to the jurisdiction of those courts and waive any objection to proceedings in them on the grounds of venue or inconvenient forum.
+
+10.4	Rights of DEVART. Nothing in this Section 10 limits the right of DEVART or any Affiliate to bring proceedings in any other court of competent jurisdiction, including the courts of the country in which you reside or have your principal place of business, to protect or enforce its intellectual property rights, to recover amounts owed to it, or to obtain injunctive or other interim relief.
+
+10.5	Negotiation. Before commencing proceedings in respect of a Dispute, the party bringing the Dispute shall notify the other party in writing and attempt in good faith to resolve the Dispute through negotiation for at least thirty (30) days after such notice. This Section 10.5 does not apply to proceedings referred to in Section 10.4.
+
+10.6	Consumers. If you are a consumer, this Section 10 does not deprive you of the protection of mandatory provisions of the law of your country of habitual residence, including mandatory provisions on jurisdiction.
+
+# 11.	NOTICES
+
+11.1	Notices to You. In addition to the methods provided in the EULA, DEVART may give you notices relating to the SOFTWARE PRODUCT, including notices under Section 3.3 and notices of changes to the EULA or these Product Terms, by displaying them in the SOFTWARE PRODUCT or the Host Application, by publishing them in any Official Channel, or by email to any address included in your Account Information. Such notices are effective when displayed, published, or sent.
+
+11.2	Notices to DEVART. You may give notices to DEVART in writing using the contact details published on the DEVART website.
+
+# 12.	GENERAL
+
+12.1	Entire Agreement. The EULA, these Product Terms, and any additional terms referred to in Section 4.3 constitute the entire agreement between you and DEVART regarding the SOFTWARE PRODUCT and supersede any other statement or description of it, including any description in an Official Channel.
+
+12.2	Assignment. DEVART may assign or transfer the EULA and these Product Terms, in whole or in part, to any Affiliate or to any successor to its business without your consent.
+
+12.3	Survival. Sections 4.2, 6, 7, 8, 9, 10, and 12, and any other provisions that by their nature are intended to survive, survive the termination or expiration of any license to the SOFTWARE PRODUCT or of the EULA.
+
+12.4	Language. These Product Terms are made in English, and the English version prevails over any translation.
+
+For questions about these Product Terms, please contact legal@devart.com.
